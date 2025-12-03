@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/TaskManagerApp.dir/src/Main.cpp.o CMakeFiles/TaskManagerApp.dir/src/TaskManager.cpp.o -o TaskManagerApp 
